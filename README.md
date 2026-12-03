@@ -25,7 +25,7 @@ Four libraries, designed to work as one.
 - [React to Image](https://github.com/hugocxl/react-to-image) — 📸 Hooks for converting your React components to images
 - [React ECharts](https://github.com/hugocxl/react-echarts) — 🐳 ECharts for React
 - [TypeScript Library Starter](https://github.com/hugocxl/typescript-library-starter) — 💎 A template for crafting Typescript libraries
-- [hugocxl.me](https://github.com/hugocxl/hugocxl.me) — ✨ My site built with Next.js, PandaCSS, Notion, and Vercel.
+- [hugocxl.me](https://github.com/hugocxl/hugocxl.me) — ✨ My site, built with Astro and hosted on GitHub Pages.
 - [Software Design Essentials](https://github.com/hugocxl/software-design-essentials) — 🏛️ Software Design Essentials
 - [dotfiles](https://github.com/hugocxl/dotfiles) — 🔋 Your dotfiles are how you personalize your system. These are mine.
 - [Serika](https://github.com/hugocxl/serika) — Serika theme for VSCode
