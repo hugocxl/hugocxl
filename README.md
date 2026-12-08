@@ -1,35 +1,50 @@
-### Hi, I'm Hugo
+## Hi, I'm Hugo
 
-CTO at [Vitruve](https://vitruve.fit/).
+CTO at [Vitruve](https://vitruve.fit/). 
 
-I build digital products and developer tools, with a focus on software design and native apps.
+I build digital products, from the first idea to the last detail.
 
-You'll find me online as **hugocxl**.
+I lead engineering and product at Vitruve, build native apps for the Mac and iPhone, and run Madrid Tech Valley, a community of founders and engineers building in Madrid.
 
-#### Stack
+You'll find me online as **hugocxl**, or in my [website](https://hugocxl.com)
 
-Four libraries, designed to work as one.
+### My personal stack
 
-- [**@hugocxl/icons**](https://github.com/hugocxl/icons) — 2,462 rounded icons in Duotone, Solid and Stroke that label what people can do.
-- [**@hugocxl/vectors**](https://github.com/hugocxl/vectors) — 2,000 isometric line illustrations that show what you mean.
-- [**@hugocxl/sounds**](https://github.com/hugocxl/sounds) — 55 multi-sampled tactile button and switch sounds for the web, powered by Web Audio.
-- [**@hugocxl/design**](https://github.com/hugocxl/design) — My personal design system, the signature across every project, giving them the type, color and space to live in.
+Native apps I build for my own work and use every day. One [subscription](https://hugocxl.com/subscription) gives you all of them.
 
-#### Projects
+- [Filmatte](https://filmatte.hugocxl.com/) — A video editor for the Mac with an AI agent built in.
+- [MacBox](https://macbox.hugocxl.com/) — Play Windows Steam games on Apple silicon, or stream them from another Mac.
+- [Screencap](https://screencap.hugocxl.com/) — Screen recording with webcam, cursor tracking and Metal effects, kept on your Mac.
+- [Superroutine](https://superroutine.hugocxl.com/) — Your calendar, reminders, tasks, habits and moods in one daily list. Coming to the App Store.
 
-- [Tab](https://github.com/hugocxl/tab) — A fully native terminal multiplexer + agent development environment for Mac
-- [Snapshot](https://snapshot.hugocxl.com) — Capture your Mac’s screen with both Command keys and paste the file path into your tools.
-- [AgentKit](https://github.com/hugocxl/agentkit) — Embed native AI conversations in macOS apps. Swift conversation UI and runtime for local Claude Code and Codex CLIs.
-- [Terai](https://github.com/terai-labs/terai) — Modern localization for TypeScript codebases
-- [Git File Timeline](https://github.com/hugocxl/git-file-timeline) — Quickly browse the history of a file from any git repository
-- [React to Image](https://github.com/hugocxl/react-to-image) — Hooks for converting your React components to images
-- [React ECharts](https://github.com/hugocxl/react-echarts) — ECharts for React
-- [TypeScript Library Starter](https://github.com/hugocxl/typescript-library-starter) — A template for crafting Typescript libraries
-- [hugocxl.com](https://github.com/hugocxl/hugocxl.me) — My site, built with Astro and hosted on GitHub Pages.
-- [Software Design Essentials](https://github.com/hugocxl/software-design-essentials) — Software Design Essentials
-- [dotfiles](https://github.com/hugocxl/dotfiles) — Your dotfiles are how you personalize your system. These are mine.
-- [Serika](https://github.com/hugocxl/serika) — Serika theme for VSCode
-- [Haramosh](https://github.com/hugocxl/haramosh) — Haramosh theme for VSCode
+### Open source
+
+When I build something useful, I share it too, for anyone to use, learn from and make better.
+
+#### Apps
+
+Apps I made for my own work, shared with everyone. Free to download, with every line of source on GitHub.
+
+- [Tab](https://hugocxl.github.io/tab/) — A native terminal multiplexer and agent development environment for the Mac.
+- [Snapshot](https://snapshot.hugocxl.com/) — Capture your Mac’s screen with both Command keys and paste the file path into your tools.
+- [AgentKit](https://hugocxl.github.io/agentkit/) — Native AI conversations for Mac apps, on the local Claude Code and Codex CLIs.
+
+#### Libraries and Misc
+
+- [Design](https://github.com/hugocxl/design) — The look of my sites: the system font, neutral greys and one blue accent, dark only.
+- [Icons](https://github.com/hugocxl/icons) — 2,462 rounded icons in Duotone, Solid and Stroke.
+- [Vectors](https://github.com/hugocxl/vectors) — 2,000 isometric line illustrations.
+- [Sounds](https://github.com/hugocxl/sounds) — Tactile interface sounds and haptics for the web.
+
+- [Terai](https://github.com/terai-labs/terai) — Localization for TypeScript codebases.
+- [React to Image](https://github.com/hugocxl/react-to-image) — Hooks that turn React components into images.
+- [React ECharts](https://hugocxl.github.io/react-echarts/) — Apache ECharts for React.
+- [Git File Timeline](https://github.com/hugocxl/git-file-timeline) — A VS Code extension to browse the history of any file as a timeline.
+
+- [TypeScript Library Starter](https://github.com/hugocxl/typescript-library-starter) — A template for TypeScript libraries.
+- [Software Design Essentials](https://github.com/hugocxl/software-design-essentials) — Notes on the essentials of software design.
+
+- [dotfiles](https://github.com/hugocxl/dotfiles) — How I set up my Mac.
 
 #### Radar
 
@@ -37,4 +52,4 @@ Tools, libraries, and ideas I'm following: [my GitHub stars](https://github.com/
 
 #### Connect
 
-[Website](https://hugocxl.com) · [@hugocxl](https://twitter.com/hugocxl) · [Email](mailto:corta.hugo@gmail.com)
+[About](https://hugocxl.com/about) · [X](https://x.com/hugocxl) · [LinkedIn](https://linkedin.com/in/hugocxl) · [Email](mailto:corta.hugo@gmail.com)
