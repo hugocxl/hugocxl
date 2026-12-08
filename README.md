@@ -35,15 +35,12 @@ Apps I made for my own work, shared with everyone. Free to download, with every 
 - [Icons](https://github.com/hugocxl/icons) — 2,462 rounded icons in Duotone, Solid and Stroke.
 - [Vectors](https://github.com/hugocxl/vectors) — 2,000 isometric line illustrations.
 - [Sounds](https://github.com/hugocxl/sounds) — Tactile interface sounds and haptics for the web.
-
 - [Terai](https://github.com/terai-labs/terai) — Localization for TypeScript codebases.
 - [React to Image](https://github.com/hugocxl/react-to-image) — Hooks that turn React components into images.
 - [React ECharts](https://hugocxl.github.io/react-echarts/) — Apache ECharts for React.
 - [Git File Timeline](https://github.com/hugocxl/git-file-timeline) — A VS Code extension to browse the history of any file as a timeline.
-
 - [TypeScript Library Starter](https://github.com/hugocxl/typescript-library-starter) — A template for TypeScript libraries.
 - [Software Design Essentials](https://github.com/hugocxl/software-design-essentials) — Notes on the essentials of software design.
-
 - [dotfiles](https://github.com/hugocxl/dotfiles) — How I set up my Mac.
 
 #### Radar
