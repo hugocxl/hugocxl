@@ -1,16 +1,14 @@
-## Hi, I'm Hugo
+## Hugo Corta
 
-CTO at [Vitruve](https://vitruve.fit/). 
+I'm Hugo Corta, product engineer and CTO at [Vitruve](https://vitruve.fit/), where I lead engineering and product.
 
-I build digital products, from the first idea to the last detail.
+I also run [my personal software studio](https://hugocxl.com/subscription), where we make native apps for the Mac and iPhone and open-source tools, and I lead [Madrid Tech Valley](https://hugocxl.com/#community), the community in Madrid for tech builders.
 
-I lead engineering and product at Vitruve, build native apps for the Mac and iPhone, and run Madrid Tech Valley, a community of founders and engineers building in Madrid.
-
-You'll find me online as **hugocxl**, or in my [website](https://hugocxl.com)
+You'll find me online as **hugocxl**, or on [my website](https://hugocxl.com).
 
 ### My personal stack
 
-Native apps I build for my own work and use every day. One [subscription](https://hugocxl.com/subscription) gives you all of them.
+Native apps for the Mac and iPhone from my studio. One [subscription](https://hugocxl.com/subscription) includes all of them.
 
 - [Filmatte](https://filmatte.hugocxl.com/) — A video editor for the Mac with an AI agent built in.
 - [MacBox](https://macbox.hugocxl.com/) — Play Windows Steam games on Apple silicon, or stream them from another Mac.
