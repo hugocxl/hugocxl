@@ -47,4 +47,4 @@ Tools, libraries, and ideas I'm following: [my GitHub stars](https://github.com/
 
 #### Connect
 
-[About](https://hugocxl.com/about) · [X](https://x.com/hugocxl) · [LinkedIn](https://linkedin.com/in/hugocxl) · [Email](mailto:corta.hugo@gmail.com)
+[About](https://hugocxl.com/about) · [X](https://x.com/hugocxl) · [LinkedIn](https://linkedin.com/in/hugocxl) · [Instagram](https://instagram.com/hugocxl) · [Email](mailto:corta.hugo@gmail.com)
